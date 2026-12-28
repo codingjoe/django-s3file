@@ -73,10 +73,7 @@ sequenceDiagram
     deactivate Django
 ```
 
-In a nutshell, we can bypass Django completely and have AWS handle
-the upload or any processing. Of course, if you want to do something
-with your file in Django, you can do so, just like before, with the
-added advantage, that your file is served from within your datacenter.
+We can bypass Django and let AWS handle the upload or any processing. If you want to work with your file in Django, you can do so, just like before, with the added advantage that your file is served from within your datacenter.
 
 ## Installation
 
